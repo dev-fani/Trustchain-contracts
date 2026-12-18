@@ -419,3 +419,6 @@ Built with ❤️ by the Trustchain Team | Powered by Stellar Soroban
 
 <!-- handsoff-issue-254 -->
 - #254: Persist the pre-checked liability total directly in single-escrow creation
+
+<!-- handsoff-issue-255 -->
+- #255: Reject escrow funding for deliveries already in transit, disputed, or terminal states
